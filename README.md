@@ -1,4 +1,4 @@
-# Kodex — NBU OpenData Bank Dashboard (Python)
+# NBU OpenData Bank Dashboard (Python)
 
 This project provides a clean, modular Python implementation to:
 - browse NBU OpenData datasets (catalog),
